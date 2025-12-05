@@ -1,0 +1,9 @@
+name: lazy-organizer
+description: Automatically organize Downloads folder.
+trigger:
+  - type: command
+    name: "Run Lazy Organizer"
+action:
+  run: |
+    python3 organize.py --path ~/Downloads --apply --bydate
+  message: "Lazy Organizer completed."
